@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dokumentasi Teknis Spesifikasi &amp; Jangkauan Pasang CCTV 97 Kota Indonesia</title>
+  <meta name="description" content="Panduan teknis pemilihan kamera Analog HD vs IP Camera, estimasi penyimpanan harddisk DVR/NVR, serta rujukan instalasi CCTV resmi di 97 kota dan kabupaten prioritas Indonesia.">
+  <meta name="robots" content="index, follow">
+  <!-- Tempel meta tag verifikasi Google Search Console di baris bawah ini bila sudah ada -->
+  <style>
+    :root { --bg: #0F172A; --panel: #FFFFFF; --accent: #0369A1; --dark: #1E293B; --muted: #475569; --border: #E2E8F0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #F8FAFC; color: var(--dark); line-height: 1.7; }
+    header { background: var(--bg); color: #fff; padding: 44px 20px; }
+    .wrap { max-width: 1020px; margin: 0 auto; }
+    header h1 { margin: 0 0 10px; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.25; }
+    header p { margin: 0 0 20px; color: #CBD5E1; max-width: 760px; }
+    .cta { display: inline-block; background: #0EA5E9; color: #fff; text-decoration: none; font-weight: 700; padding: 10px 18px; border-radius: 8px; font-size: .94rem; }
+    .cta:hover { background: #0284C7; }
+    main { padding: 28px 20px 44px; }
+    article { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+    h2 { margin: 0 0 12px; font-size: 1.32rem; color: var(--bg); }
+    h3 { margin: 20px 0 8px; font-size: 1.03rem; color: var(--bg); border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .92rem; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+    th { background: #F1F5F9; color: var(--bg); }
+    .note { background: #F0F9FF; border-left: 4px solid #0EA5E9; padding: 12px 14px; border-radius: 6px; font-size: .92rem; color: #0C4A6E; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .links a { background: #F0F9FF; color: var(--accent); border: 1px solid #BAE6FD; padding: 6px 11px; border-radius: 7px; text-decoration: none; font-weight: 600; font-size: .86rem; }
+    .links a:hover { background: var(--accent); color: #fff; }
+    footer { text-align: center; padding: 18px 20px 36px; font-size: .88rem; color: var(--muted); }
+    footer a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    @media (max-width: 640px) { table, thead, tbody, th, td, tr { font-size: .84rem; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Dokumentasi Teknis Perencanaan Sistem CCTV &amp; Direktori 97 Wilayah</h1>
+    <p>Referensi spesifikasi perangkat kamera pengawas, perbandingan sistem Analog HD dan IP Camera, kalkulasi kapasitas harddisk perekam, serta rujukan instalasi profesional untuk 97 kota dan kabupaten prioritas di Indonesia.</p>
+    <a class="cta" href="https://indotechcctv.id/pasang-cctv">Buka Halaman Utama Indotech CCTV</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+    <h2>1. Perbandingan Arsitektur Analog HD vs IP Camera</h2>
+    <p>Sebelum menentukan perangkat pada proyek <a href="https://indotechcctv.id/pasang-cctv">pasang CCTV</a>, pemilihan antara sistem DVR (Analog HD) dan NVR (IP Camera) sebaiknya mempertimbangkan jarak tarikan kabel, kondisi pencahayaan malam, serta rencana penambahan kamera di masa depan.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Parameter Teknis</th>
+          <th>Analog HD (DVR + Coaxial)</th>
+          <th>IP Camera (NVR + Kabel LAN / PoE)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Kabel &amp; Daya</td>
+          <td>Coaxial RG59 / RG6 + jalur adaptor terpisah</td>
+          <td>UTP Cat5e / Cat6 (mendukung PoE data &amp; daya dalam 1 kabel)</td>
+        </tr>
+        <tr>
+          <td>Resolusi &amp; Fitur</td>
+          <td>2 MP hingga 5 MP, stabil dan ekonomis untuk 2–8 kamera</td>
+          <td>2 MP hingga 8 MP (4K), mendukung deteksi pintar &amp; integrasi jaringan</td>
+        </tr>
+        <tr>
+          <td>Rekomendasi Lokasi</td>
+          <td>Rumah tinggal, ruko, kios, minimarket, kantor kecil</td>
+          <td>Gudang logistik, pabrik, sekolah, hotel, perkantoran besar</td>
+        </tr>
+      </tbody>
+    </table>
+  </article>
+
+  <article>
+    <h2>2. Estimasi Durasi Simpan Harddisk Surveillance (H.265)</h2>
+    <p>Pastikan unit perekam menggunakan harddisk khusus perekaman nonstop 24 jam agar stabil pada suhu kerja tinggi dan meminimalkan kegagalan penulisan data:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Konfigurasi Paket</th>
+          <th>Harddisk 500 GB</th>
+          <th>Harddisk 1 TB</th>
+          <th>Harddisk 2 TB</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Paket 2 Kamera (2 MP)</td>
+          <td>&plusmn; 12–15 hari</td>
+          <td>&plusmn; 25–30 hari</td>
+          <td>&plusmn; 50–60 hari</td>
+        </tr>
+        <tr>
+          <td>Paket 4 Kamera (2 MP)</td>
+          <td>&plusmn; 6–8 hari</td>
+          <td>&plusmn; 12–15 hari</td>
+          <td>&plusmn; 25–30 hari</td>
+        </tr>
+        <tr>
+          <td>Paket 8 Kamera (2 MP)</td>
+          <td>&plusmn; 3–4 hari</td>
+          <td>&plusmn; 6–8 hari</td>
+          <td>&plusmn; 12–15 hari</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="note"><strong>Tips Lapangan:</strong> Mengaktifkan fitur <em>Motion Detection</em> (merekam saat ada gerakan) di area dengan aktivitas rendah dapat memperpanjang durasi simpan hingga 1,5–2 kali lipat dibandingkan rekaman kontinu.</div>
+  </article>
+
+  <article>
+    <h2>3. Direktori Rujukan Instalasi CCTV — 97 Kota &amp; Kabupaten Prioritas</h2>
+    <p>Daftar berikut merujuk langsung ke halaman resmi informasi paket terima beres, kalkulator estimasi biaya, dan cakupan wilayah pada situs <a href="https://indotechcctv.id/pasang-cctv">Indotech CCTV Indonesia</a>:</p>
+
+    <h3>Jawa Tengah &amp; DI Yogyakarta (27 Wilayah)</h3>
+    <div class="links">
+      <a href="https://indotechcctv.id/pasang-cctv/salatiga">Salatiga</a>
+      <a href="https://indotechcctv.id/pasang-cctv/semarang">Semarang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/kabupaten-semarang">Kabupaten Semarang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/solo">Solo</a>
+      <a href="https://indotechcctv.id/pasang-cctv/surakarta">Surakarta</a>
+      <a href="https://indotechcctv.id/pasang-cctv/boyolali">Boyolali</a>
+      <a href="https://indotechcctv.id/pasang-cctv/klaten">Klaten</a>
+      <a href="https://indotechcctv.id/pasang-cctv/magelang">Magelang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/kudus">Kudus</a>
+      <a href="https://indotechcctv.id/pasang-cctv/jepara">Jepara</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pati">Pati</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pekalongan">Pekalongan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/tegal">Tegal</a>
+      <a href="https://indotechcctv.id/pasang-cctv/purwokerto">Purwokerto</a>
+      <a href="https://indotechcctv.id/pasang-cctv/banyumas">Banyumas</a>
+      <a href="https://indotechcctv.id/pasang-cctv/cilacap">Cilacap</a>
+      <a href="https://indotechcctv.id/pasang-cctv/kebumen">Kebumen</a>
+      <a href="https://indotechcctv.id/pasang-cctv/purworejo">Purworejo</a>
+      <a href="https://indotechcctv.id/pasang-cctv/wonogiri">Wonogiri</a>
+      <a href="https://indotechcctv.id/pasang-cctv/sragen">Sragen</a>
+      <a href="https://indotechcctv.id/pasang-cctv/karanganyar">Karanganyar</a>
+      <a href="https://indotechcctv.id/pasang-cctv/sukoharjo">Sukoharjo</a>
+      <a href="https://indotechcctv.id/pasang-cctv/yogyakarta">Yogyakarta</a>
+      <a href="https://indotechcctv.id/pasang-cctv/sleman">Sleman</a>
+      <a href="https://indotechcctv.id/pasang-cctv/bantul">Bantul</a>
+      <a href="https://indotechcctv.id/pasang-cctv/kulon-progo">Kulon Progo</a>
+      <a href="https://indotechcctv.id/pasang-cctv/gunungkidul">Gunungkidul</a>
+    </div>
+
+    <h3>DKI Jakarta, Banten &amp; Jawa Barat (18 Wilayah)</h3>
+    <div class="links">
+      <a href="https://indotechcctv.id/pasang-cctv/jakarta-pusat">Jakarta Pusat</a>
+      <a href="https://indotechcctv.id/pasang-cctv/jakarta-selatan">Jakarta Selatan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/jakarta-barat">Jakarta Barat</a>
+      <a href="https://indotechcctv.id/pasang-cctv/jakarta-timur">Jakarta Timur</a>
+      <a href="https://indotechcctv.id/pasang-cctv/jakarta-utara">Jakarta Utara</a>
+      <a href="https://indotechcctv.id/pasang-cctv/bogor">Bogor</a>
+      <a href="https://indotechcctv.id/pasang-cctv/depok">Depok</a>
+      <a href="https://indotechcctv.id/pasang-cctv/tangerang">Tangerang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/tangerang-selatan">Tangerang Selatan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/bekasi">Bekasi</a>
+      <a href="https://indotechcctv.id/pasang-cctv/bandung">Bandung</a>
+      <a href="https://indotechcctv.id/pasang-cctv/cimahi">Cimahi</a>
+      <a href="https://indotechcctv.id/pasang-cctv/karawang">Karawang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/cirebon">Cirebon</a>
+      <a href="https://indotechcctv.id/pasang-cctv/tasikmalaya">Tasikmalaya</a>
+      <a href="https://indotechcctv.id/pasang-cctv/sukabumi">Sukabumi</a>
+      <a href="https://indotechcctv.id/pasang-cctv/serang">Serang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/cilegon">Cilegon</a>
+    </div>
+
+    <h3>Jawa Timur &amp; Bali (17 Wilayah)</h3>
+    <div class="links">
+      <a href="https://indotechcctv.id/pasang-cctv/surabaya">Surabaya</a>
+      <a href="https://indotechcctv.id/pasang-cctv/sidoarjo">Sidoarjo</a>
+      <a href="https://indotechcctv.id/pasang-cctv/gresik">Gresik</a>
+      <a href="https://indotechcctv.id/pasang-cctv/malang">Malang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/batu">Batu</a>
+      <a href="https://indotechcctv.id/pasang-cctv/mojokerto">Mojokerto</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pasuruan">Pasuruan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/kediri">Kediri</a>
+      <a href="https://indotechcctv.id/pasang-cctv/blitar">Blitar</a>
+      <a href="https://indotechcctv.id/pasang-cctv/madiun">Madiun</a>
+      <a href="https://indotechcctv.id/pasang-cctv/jember">Jember</a>
+      <a href="https://indotechcctv.id/pasang-cctv/banyuwangi">Banyuwangi</a>
+      <a href="https://indotechcctv.id/pasang-cctv/denpasar">Denpasar</a>
+      <a href="https://indotechcctv.id/pasang-cctv/badung">Badung</a>
+      <a href="https://indotechcctv.id/pasang-cctv/gianyar">Gianyar</a>
+      <a href="https://indotechcctv.id/pasang-cctv/tabanan">Tabanan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/buleleng">Buleleng</a>
+    </div>
+
+    <h3>Pulau Sumatra — Kota &amp; Kabupaten Pilihan (11 Wilayah)</h3>
+    <div class="links">
+      <a href="https://indotechcctv.id/pasang-cctv/banda-aceh">Banda Aceh</a>
+      <a href="https://indotechcctv.id/pasang-cctv/medan">Medan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/binjai">Binjai</a>
+      <a href="https://indotechcctv.id/pasang-cctv/langkat">Langkat</a>
+      <a href="https://indotechcctv.id/pasang-cctv/deli-serdang">Deli Serdang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pematangsiantar">Pematangsiantar</a>
+      <a href="https://indotechcctv.id/pasang-cctv/palembang">Palembang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/prabumulih">Prabumulih</a>
+      <a href="https://indotechcctv.id/pasang-cctv/kota-bengkulu">Kota Bengkulu</a>
+      <a href="https://indotechcctv.id/pasang-cctv/jambi">Jambi</a>
+      <a href="https://indotechcctv.id/pasang-cctv/padang">Padang</a>
+    </div>
+
+    <h3>Provinsi Lampung — Lengkap 15 Kota &amp; Kabupaten</h3>
+    <div class="links">
+      <a href="https://indotechcctv.id/pasang-cctv/bandar-lampung">Bandar Lampung</a>
+      <a href="https://indotechcctv.id/pasang-cctv/metro">Metro</a>
+      <a href="https://indotechcctv.id/pasang-cctv/lampung-barat">Lampung Barat</a>
+      <a href="https://indotechcctv.id/pasang-cctv/lampung-selatan">Lampung Selatan</a>
+      <a href="https://indotechcctv.id/pasang-cctv/lampung-tengah">Lampung Tengah</a>
+      <a href="https://indotechcctv.id/pasang-cctv/lampung-timur">Lampung Timur</a>
+      <a href="https://indotechcctv.id/pasang-cctv/lampung-utara">Lampung Utara</a>
+      <a href="https://indotechcctv.id/pasang-cctv/mesuji">Mesuji</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pesawaran">Pesawaran</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pesisir-barat">Pesisir Barat</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pringsewu">Pringsewu</a>
+      <a href="https://indotechcctv.id/pasang-cctv/tanggamus">Tanggamus</a>
+      <a href="https://indotechcctv.id/pasang-cctv/tulang-bawang">Tulang Bawang</a>
+      <a href="https://indotechcctv.id/pasang-cctv/tulang-bawang-barat">Tulang Bawang Barat</a>
+      <a href="https://indotechcctv.id/pasang-cctv/way-kanan">Way Kanan</a>
+    </div>
+
+    <h3>Kalimantan, Sulawesi &amp; Nusa Tenggara Timur (9 Wilayah)</h3>
+    <div class="links">
+      <a href="https://indotechcctv.id/pasang-cctv/banjarbaru">Banjarbaru</a>
+      <a href="https://indotechcctv.id/pasang-cctv/banjarmasin">Banjarmasin</a>
+      <a href="https://indotechcctv.id/pasang-cctv/pontianak">Pontianak</a>
+      <a href="https://indotechcctv.id/pasang-cctv/mempawah">Mempawah</a>
+      <a href="https://indotechcctv.id/pasang-cctv/makassar">Makassar</a>
+      <a href="https://indotechcctv.id/pasang-cctv/maros">Maros</a>
+      <a href="https://indotechcctv.id/pasang-cctv/gorontalo">Gorontalo</a>
+      <a href="https://indotechcctv.id/pasang-cctv/palu">Palu</a>
+      <a href="https://indotechcctv.id/pasang-cctv/kupang">Kupang</a>
+    </div>
+  </article>
+</main>
+
+<footer>
+  Dokumentasi Teknis Perencanaan CCTV &bull; Rujukan Resmi: <a href="https://indotechcctv.id/pasang-cctv">Indotech CCTV Indonesia</a>
+</footer>
+
+</body>
+</html>
